@@ -29,6 +29,10 @@
             <span class="icon">👥</span>
             <span>顧客動線シミュレーション</span>
           </router-link>
+          <router-link to="/real-floor-map" class="menu-item">
+            <span class="icon">🗺️</span>
+            <span>実フロアマップ分析</span>
+          </router-link>
           <router-link to="/react-customer-flow" class="menu-item">
             <span class="icon">🚶</span>
             <span>リアルタイム動線分析</span>

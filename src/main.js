@@ -8,6 +8,7 @@ import HeatmapAnalysis from './views/HeatmapAnalysis.vue'
 import AgentSimulation from './views/AgentSimulation.vue'
 import ReactCustomerFlow from './views/ReactCustomerFlow.vue'
 import LotteAnalyticsView from './views/LotteAnalyticsView.vue'
+import RealFloorMapView from './views/RealFloorMapView.vue'
 
 const routes = [
   { path: '/', redirect: '/dashboard' },
@@ -17,7 +18,8 @@ const routes = [
   { path: '/heatmap', component: HeatmapAnalysis },
   { path: '/agent-simulation', component: AgentSimulation },
   { path: '/react-customer-flow', component: ReactCustomerFlow },
-  { path: '/lotte-analytics', component: LotteAnalyticsView }
+  { path: '/lotte-analytics', component: LotteAnalyticsView },
+  { path: '/real-floor-map', component: RealFloorMapView }
 ]
 
 const router = createRouter({
