@@ -21,6 +21,10 @@
             <span class="icon">📊</span>
             <span>ダッシュボード</span>
           </router-link>
+          <router-link to="/lotte-analytics" class="menu-item">
+            <span class="icon">🍫</span>
+            <span>LOTTE統合分析</span>
+          </router-link>
           <router-link to="/agent-simulation" class="menu-item">
             <span class="icon">👥</span>
             <span>顧客動線シミュレーション</span>
