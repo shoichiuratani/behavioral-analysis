@@ -7,6 +7,15 @@
     
     <div class="cards-grid">
       <div class="card">
+        <div class="card-icon">👥</div>
+        <div class="card-content">
+          <h3>顧客動線シミュレーション</h3>
+          <p>20名のエージェントがリアルタイムで店内を移動</p>
+          <button @click="$router.push('/agent-simulation')" class="card-button">開く</button>
+        </div>
+      </div>
+      
+      <div class="card">
         <div class="card-icon">🏪</div>
         <div class="card-content">
           <h3>店内映像分析</h3>

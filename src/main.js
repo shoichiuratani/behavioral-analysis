@@ -5,13 +5,15 @@ import Dashboard from './views/Dashboard.vue'
 import StoreLayoutSimulation from './views/StoreLayoutSimulation.vue'
 import FloorSimulation from './views/FloorSimulation.vue'
 import HeatmapAnalysis from './views/HeatmapAnalysis.vue'
+import AgentSimulation from './views/AgentSimulation.vue'
 
 const routes = [
   { path: '/', redirect: '/dashboard' },
   { path: '/dashboard', component: Dashboard },
   { path: '/store-simulation', component: StoreLayoutSimulation },
   { path: '/floor-simulation', component: FloorSimulation },
-  { path: '/heatmap', component: HeatmapAnalysis }
+  { path: '/heatmap', component: HeatmapAnalysis },
+  { path: '/agent-simulation', component: AgentSimulation }
 ]
 
 const router = createRouter({
